@@ -33,7 +33,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **EDIT-01**: Monaco editor loads without internet (offline/bundled)
 - [ ] **EDIT-02**: Syntax highlighting works for TypeScript, JavaScript, Python, Rust, Go, Markdown
 - [ ] **EDIT-03**: User can open files in editor from file explorer
-- [ ] **EDIT-04**: Multiple files open in tabs simultaneously
+- [ ] ] **EDIT-04**: Multiple files open in tabs simultaneously
 - [ ] **EDIT-05**: Inline diff view shows agent changes (before/after)
 - [ ] **EDIT-06**: LSP provides autocomplete for TypeScript/JavaScript
 - [ ] **EDIT-07**: LSP provides go-to-definition for TypeScript/JavaScript
@@ -209,26 +209,107 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FNDN-* | Phase 1 | Pending |
-| AGNT-* | Phase 2 | Pending |
-| EDIT-* | Phase 3 | Pending |
-| TERM-* | Phase 3 | Pending |
-| GSD-* | Phase 4 | Pending |
-| DASH-* | Phase 4 | Pending |
-| MEM-* | Phase 5 | Pending |
-| REG-* | Phase 6 | Pending |
-| TG-* | Phase 7 | Pending |
-| GIT-* | Phase 4 | Pending |
-| SET-* | Phase 2 | Pending |
-| REL-* | Phase 8 | Pending |
-| OBS-* | Phase 1 | Pending |
-| BLD-* | All Phases | Pending |
+| FNDN-01 | Phase 1 | Pending |
+| FNDN-02 | Phase 1 | Pending |
+| FNDN-03 | Phase 1 | Pending |
+| FNDN-04 | Phase 1 | Pending |
+| FNDN-05 | Phase 1 | Pending |
+| FNDN-06 | Phase 1 | Pending |
+| FNDN-07 | Phase 1 | Pending |
+| AGNT-01 | Phase 2 | Pending |
+| AGNT-02 | Phase 2 | Pending |
+| AGNT-03 | Phase 2 | Pending |
+| AGNT-04 | Phase 2 | Pending |
+| AGNT-05 | Phase 2 | Pending |
+| AGNT-06 | Phase 2 | Pending |
+| AGNT-07 | Phase 2 | Pending |
+| AGNT-08 | Phase 2 | Pending |
+| EDIT-01 | Phase 3 | Pending |
+| EDIT-02 | Phase 3 | Pending |
+| EDIT-03 | Phase 3 | Pending |
+| EDIT-04 | Phase 3 | Pending |
+| EDIT-05 | Phase 3 | Pending |
+| EDIT-06 | Phase 3 | Pending |
+| EDIT-07 | Phase 3 | Pending |
+| EDIT-08 | Phase 3 | Pending |
+| TERM-01 | Phase 3 | Pending |
+| TERM-02 | Phase 3 | Pending |
+| TERM-03 | Phase 3 | Pending |
+| TERM-04 | Phase 3 | Pending |
+| GSD-01 | Phase 4 | Pending |
+| GSD-02 | Phase 4 | Pending |
+| GSD-03 | Phase 4 | Pending |
+| GSD-04 | Phase 4 | Pending |
+| GSD-05 | Phase 4 | Pending |
+| GSD-06 | Phase 4 | Pending |
+| GSD-07 | Phase 4 | Pending |
+| GSD-08 | Phase 4 | Pending |
+| GSD-09 | Phase 4 | Pending |
+| GSD-10 | Phase 4 | Pending |
+| GSD-11 | Phase 4 | Pending |
+| DASH-01 | Phase 4 | Pending |
+| DASH-02 | Phase 4 | Pending |
+| DASH-03 | Phase 4 | Pending |
+| DASH-04 | Phase 4 | Pending |
+| DASH-05 | Phase 4 | Pending |
+| REG-01 | Phase 6 | Pending |
+| REG-02 | Phase 6 | Pending |
+| REG-03 | Phase 6 | Pending |
+| REG-04 | Phase 6 | Pending |
+| REG-05 | Phase 6 | Pending |
+| MEM-01 | Phase 5 | Pending |
+| MEM-02 | Phase 5 | Pending |
+| MEM-03 | Phase 5 | Pending |
+| MEM-04 | Phase 5 | Pending |
+| MEM-05 | Phase 5 | Pending |
+| MEM-06 | Phase 5 | Pending |
+| MEM-07 | Phase 5 | Pending |
+| MEM-08 | Phase 5 | Pending |
+| MEM-09 | Phase 5 | Pending |
+| MEM-10 | Phase 5 | Pending |
+| TG-01 | Phase 7 | Pending |
+| TG-02 | Phase 7 | Pending |
+| TG-03 | Phase 7 | Pending |
+| TG-04 | Phase 7 | Pending |
+| TG-05 | Phase 7 | Pending |
+| TG-06 | Phase 7 | Pending |
+| TG-07 | Phase 7 | Pending |
+| GIT-01 | Phase 4 | Pending |
+| GIT-02 | Phase 4 | Pending |
+| GIT-03 | Phase 4 | Pending |
+| GIT-04 | Phase 4 | Pending |
+| SET-01 | Phase 2 | Pending |
+| SET-02 | Phase 2 | Pending |
+| SET-03 | Phase 2 | Pending |
+| SET-04 | Phase 2 | Pending |
+| SET-05 | Phase 2 | Pending |
+| SET-06 | Phase 2 | Pending |
+| REL-01 | Phase 8 | Pending |
+| REL-02 | Phase 8 | Pending |
+| REL-03 | Phase 8 | Pending |
+| REL-04 | Phase 8 | Pending |
+| REL-05 | Phase 8 | Pending |
+| REL-06 | Phase 8 | Pending |
+| REL-07 | Phase 8 | Pending |
+| OBS-01 | Phase 1 | Pending |
+| OBS-02 | Phase 1 | Pending |
+| OBS-03 | Phase 1 | Pending |
+| OBS-04 | Phase 1 | Pending |
+| OBS-05 | Phase 1 | Pending |
+| OBS-06 | Phase 1 | Pending |
+| OBS-07 | Phase 1 | Pending |
+| BLD-01 | All Phases | Pending |
+| BLD-02 | All Phases | Pending |
+| BLD-03 | All Phases | Pending |
+| BLD-04 | All Phases | Pending |
+| BLD-05 | All Phases | Pending |
+| BLD-06 | All Phases | Pending |
 
 **Coverage:**
-- v1 requirements: 78 total
-- Mapped to phases: 78
+- v1 requirements: 95 total
+- Mapped to phases: 95
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-01-31*
-*Last updated: 2026-01-31 after initial definition*
+*Last updated: 2026-01-31 after roadmap creation*
