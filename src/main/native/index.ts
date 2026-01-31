@@ -1,9 +1,9 @@
 import { verifySqlite, type ModuleStatus as SqliteStatus } from './sqlite'
 import { verifyLanceDB, type ModuleStatus as LanceStatus } from './vector'
 import { verifyKuzu, type ModuleStatus as KuzuStatus } from './graph'
-import { getLogger } from '../logging'
+import { createChildLogger } from '../logging/logger'
 
-const logger = getLogger('native-modules')
+const logger = createChildLogger('native-modules')
 
 export interface ModuleStatus {
   loaded: boolean

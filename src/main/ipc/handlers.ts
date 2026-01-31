@@ -2,6 +2,7 @@ import { ipcMain } from 'electron'
 import { IPC_CHANNELS } from './channels'
 import type { NativeModuleStatus, LogData } from './channels'
 import { logger } from '../logging/logger'
+import { getNativeModuleStatus } from '../native'
 
 export function registerIpcHandlers(): void {
   ipcMain.handle(IPC_CHANNELS.NATIVE_STATUS, handleNativeStatus)
@@ -18,12 +19,18 @@ export function removeIpcHandlers(): void {
 }
 
 async function handleNativeStatus(): Promise<NativeModuleStatus> {
-  // Stub implementation - will be populated when native modules are integrated
-  return {
-    sqlite: { loaded: false },
-    lancedb: { loaded: false },
-    kuzu: { loaded: false },
+  const status = getNativeModuleStatus()
+
+  // If status hasn't been cached yet, return default
+  if (!status) {
+    return {
+      sqlite: { loaded: false },
+      lancedb: { loaded: false },
+      kuzu: { loaded: false },
+    }
   }
+
+  return status
 }
 
 function handleLog(_event: Electron.IpcMainEvent, data: LogData): void {
