@@ -4,7 +4,6 @@ import { resolve } from 'path'
 export default defineConfig({
   main: {
     build: {
-      outDir: 'dist/main',
       rollupOptions: {
         external: ['electron']
       }
@@ -17,7 +16,6 @@ export default defineConfig({
   },
   preload: {
     build: {
-      outDir: 'dist/preload',
       rollupOptions: {
         external: ['electron']
       }
@@ -29,9 +27,6 @@ export default defineConfig({
     }
   },
   renderer: {
-    build: {
-      outDir: 'dist/renderer'
-    },
     resolve: {
       alias: {
         '@shared': resolve(__dirname, 'src/shared')

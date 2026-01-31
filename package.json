@@ -1,7 +1,7 @@
 {
   "name": "gsd-ide",
   "version": "0.1.0",
-  "main": "dist/main/index.js",
+  "main": "out/main/index.js",
   "description": "GSD IDE - Get Shit Done development environment",
   "author": "Lex Christopherson",
   "license": "MIT",

@@ -5,3 +5,16 @@
 .planning/checkpoints/
 
 source-repos/
+
+# Build output
+node_modules/
+out/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
