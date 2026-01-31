@@ -6,8 +6,9 @@ export interface ModuleStatus {
 
 export async function verifyLanceDB(): Promise<ModuleStatus> {
   try {
-    // Verify module imports without creating database
-    const lancedb = await import('@lancedb/lancedb')
+    // Use require() for native modules - must be loaded from node_modules at runtime
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    const lancedb = require('@lancedb/lancedb')
 
     // Check if connect function exists
     if (typeof lancedb.connect !== 'function') {

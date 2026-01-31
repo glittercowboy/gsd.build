@@ -6,8 +6,9 @@ export interface ModuleStatus {
 
 export async function verifyKuzu(): Promise<ModuleStatus> {
   try {
-    // Verify module imports
-    const kuzu = await import('kuzu')
+    // Use require() for native modules - must be loaded from node_modules at runtime
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    const kuzu = require('kuzu')
 
     // Check if Database class exists
     if (typeof kuzu.Database !== 'function') {
