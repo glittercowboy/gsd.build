@@ -30,10 +30,15 @@ GSD IDE is built in 9 phases from foundation to distribution. Each phase produce
   5. IPC communication between main/renderer/utility processes works
   6. Structured JSON logs written to external files
   7. Test suite runs on all platforms in CI
-**Plans**: TBD
+**Plans**: 6 plans
 
 Plans:
-- [ ] TBD
+- [ ] 01-01-PLAN.md — Project scaffolding with electron-vite and basic Electron shell
+- [ ] 01-02-PLAN.md — Structured logging with pino (file output, correlation IDs)
+- [ ] 01-03-PLAN.md — IPC infrastructure and utility process stub
+- [ ] 01-04-PLAN.md — Native module installation and verification
+- [ ] 01-05-PLAN.md — Test suite (vitest) and CI pipeline (GitHub Actions)
+- [ ] 01-06-PLAN.md — Packaging with electron-builder and verification checkpoint
 
 ### Phase 2: Agent Integration
 **Goal**: Pi agent runtime embedded and responds to user messages
@@ -77,7 +82,7 @@ Plans:
   1. User can initialize new GSD project via questioning flow
   2. GSD research phase runs with parallel researcher agents
   3. GSD generates requirements and roadmap from user input
-  4. User can plan a phase (research → plan → check)
+  4. User can plan a phase (research -> plan -> check)
   5. User can execute a phase with parallel task execution
   6. Agent pauses at checkpoints and waits for user response
   7. Dashboard shows roadmap, current phase, and progress visually
@@ -173,7 +178,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/6 | Planned | - |
 | 2. Agent Integration | 0/TBD | Not started | - |
 | 3. Editor & Terminal | 0/TBD | Not started | - |
 | 4. GSD Integration | 0/TBD | Not started | - |
