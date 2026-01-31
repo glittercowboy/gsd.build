@@ -1,14 +1,7 @@
 import { ipcMain } from 'electron'
 import { IPC_CHANNELS } from './channels'
 import type { NativeModuleStatus, LogData } from './channels'
-
-// Stub logger until logging plan completes
-const logger = {
-  info: (msg: string, meta?: object) => console.log('[INFO]', msg, meta || ''),
-  warn: (msg: string, meta?: object) => console.warn('[WARN]', msg, meta || ''),
-  error: (msg: string, meta?: object) => console.error('[ERROR]', msg, meta || ''),
-  debug: (msg: string, meta?: object) => console.log('[DEBUG]', msg, meta || ''),
-}
+import { logger } from '../logging/logger'
 
 export function registerIpcHandlers(): void {
   ipcMain.handle(IPC_CHANNELS.NATIVE_STATUS, handleNativeStatus)
@@ -35,6 +28,22 @@ async function handleNativeStatus(): Promise<NativeModuleStatus> {
 
 function handleLog(_event: Electron.IpcMainEvent, data: LogData): void {
   const { level, message, meta } = data
-  const logFn = logger[level as keyof typeof logger] || logger.info
-  logFn(message, meta)
+
+  // Map level to logger method
+  switch (level) {
+    case 'debug':
+      logger.debug(meta || {}, message)
+      break
+    case 'info':
+      logger.info(meta || {}, message)
+      break
+    case 'warn':
+      logger.warn(meta || {}, message)
+      break
+    case 'error':
+      logger.error(meta || {}, message)
+      break
+    default:
+      logger.info(meta || {}, message)
+  }
 }

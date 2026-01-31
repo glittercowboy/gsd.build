@@ -1,11 +1,6 @@
 import { utilityProcess, type UtilityProcess } from 'electron'
 import path from 'path'
-
-// Stub logger until logging plan completes
-const logger = {
-  info: (msg: string, meta?: object) => console.log('[INFO]', msg, meta || ''),
-  warn: (msg: string, meta?: object) => console.warn('[WARN]', msg, meta || ''),
-}
+import { logger } from '../logging/logger'
 
 let agentProcess: UtilityProcess | null = null
 
@@ -14,7 +9,10 @@ export function spawnUtilityProcess(): UtilityProcess {
     return agentProcess
   }
 
-  const modulePath = path.join(__dirname, '../../utility/index.js')
+  // In dev mode, __dirname points to out/main
+  // In production, same structure
+  // utility is built to out/utility/index.js
+  const modulePath = path.join(__dirname, '../utility/index.js')
 
   agentProcess = utilityProcess.fork(modulePath, [], {
     serviceName: 'GSD Agent',
