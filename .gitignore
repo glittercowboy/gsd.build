@@ -3,3 +3,5 @@
 .planning/autopilot.lock
 .planning/logs/
 .planning/checkpoints/
+
+source-repos/
