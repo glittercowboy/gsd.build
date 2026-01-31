@@ -1,0 +1,50 @@
+appId: ai.gsd.ide
+productName: GSD IDE
+copyright: Copyright 2026
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - out/**/*
+  - package.json
+
+# CRITICAL: Unpack native modules from ASAR
+# Native .node files cannot be code-signed inside ASAR
+# Must be extracted for macOS notarization and runtime loading
+asarUnpack:
+  - "**/*.node"
+  - "**/better-sqlite3/**"
+  - "**/lancedb/**"
+  - "**/kuzu/**"
+
+mac:
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+    - target: zip
+      arch: [x64, arm64]
+  category: public.app-category.developer-tools
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: resources/entitlements.mac.plist
+  entitlementsInherit: resources/entitlements.mac.plist
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]  # ARM64 Windows is rare, skip for v1
+  requestedExecutionLevel: asInvoker
+
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+    - target: deb
+      arch: [x64]
+  category: Development
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
