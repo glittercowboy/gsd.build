@@ -10,6 +10,11 @@ function generateCorrelationId(): string {
   return `${Date.now()}-${++counter}`
 }
 
+// Error serializer for pino
+const serializers = {
+  error: pino.stdSerializers.err,
+}
+
 // Create logger with appropriate transport
 export const logger = pino(
   {
@@ -19,6 +24,7 @@ export const logger = pino(
       app: 'gsd-ide',
       version: app.getVersion(),
     },
+    serializers,
     mixin: () => ({
       correlationId: generateCorrelationId(),
     }),
@@ -40,3 +46,6 @@ export const logger = pino(
 export function createChildLogger(name: string): pino.Logger {
   return logger.child({ module: name })
 }
+
+// Re-export error logging utilities
+export { logError } from './errors'
