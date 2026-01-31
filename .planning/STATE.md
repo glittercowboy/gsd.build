@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-01-31)
 ## Current Position
 
 Phase: 1 of 9 (Foundation)
-Plan: 4 of TBD in current phase
+Plan: 5 of TBD in current phase
 Status: In progress
-Last activity: 2026-01-31 — Completed 01-04-PLAN.md (Native Modules)
+Last activity: 2026-01-31 — Completed 01-05-PLAN.md (Test Infrastructure & CI)
 
-Progress: [████░░░░░░] ~40%
+Progress: [█████░░░░░] ~50%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
-- Average duration: 4.25 min
-- Total execution time: 0.28 hours
+- Total plans completed: 5
+- Average duration: 4.0 min
+- Total execution time: 0.33 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-foundation | 4 | 17min | 4.25min |
+| 01-foundation | 5 | 20min | 4.0min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (3min), 01-02 (4min), 01-03 (6min), 01-04 (4min)
-- Trend: Consistent pace, good velocity
+- Last 5 plans: 01-01 (3min), 01-02 (4min), 01-03 (6min), 01-04 (4min), 01-05 (3min)
+- Trend: Consistent pace, excellent velocity
 
 *Updated after each plan completion*
 
@@ -56,6 +56,9 @@ Recent decisions affecting current work:
 | 01-foundation | 04 | Use LanceDB 0.23.0 (latest stable) | Version 0.24 not yet published |
 | 01-foundation | 04 | Verify modules at startup before window creation | Catches issues early in launch sequence |
 | 01-foundation | 04 | Continue app launch even if modules fail | Graceful degradation, app can show errors in UI |
+| 01-foundation | 05 | Use vitest over jest for testing | ESM-native, faster, matches Pi stack |
+| 01-foundation | 05 | Node environment for tests | Testing main process, not renderer |
+| 01-foundation | 05 | ARM64 testing deferred to release workflow | GitHub ARM64 runners limited/expensive |
 
 ### Pending Todos
 
@@ -66,11 +69,12 @@ None yet.
 | Issue | Phase | Severity | Notes |
 |-------|-------|----------|-------|
 | Kuzu npm package deprecated warning | 01-04 | Low | Package functional, appears to be publishing issue not abandonment |
+| CI lint job will fail until React types installed | 01-05 | Low | Expected - renderer setup happens in Phase 2 |
 
 ## Session Continuity
 
-Last session: 2026-01-31 18:56 UTC
-Stopped at: Completed 01-04-PLAN.md (Native Modules)
+Last session: 2026-01-31 19:02 UTC
+Stopped at: Completed 01-05-PLAN.md (Test Infrastructure & CI)
 Resume file: None
 
 ## Autopilot
