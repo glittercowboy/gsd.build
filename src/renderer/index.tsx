@@ -1,10 +1,16 @@
-// Vanilla DOM implementation until React is added
-const app = document.getElementById('app')
-if (app) {
-  app.innerHTML = `
-    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh;">
-      <h1>GSD IDE</h1>
-      <p>Platform: ${window.electronAPI?.platform || 'unknown'}</p>
-    </div>
-  `
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import App from './App'
+import './styles.css'
+
+const container = document.getElementById('app')
+if (!container) {
+  throw new Error('Root element #app not found')
 }
+
+const root = createRoot(container)
+root.render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+)
