@@ -19,6 +19,7 @@
     "package:win": "electron-vite build && electron-builder --win",
     "package:linux": "electron-vite build && electron-builder --linux",
     "test:e2e": "playwright test",
+    "test:e2e:headless": "xvfb-run --auto-servernum -- playwright test",
     "test:all": "npm test && npm run test:e2e"
   },
   "devDependencies": {

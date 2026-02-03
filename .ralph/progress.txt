@@ -1,0 +1,43 @@
+== Session 2026-02-03 ==
+
+[COMPLETED] Set up TailwindCSS with custom dark theme (textured background)
+- Installed @tailwindcss/postcss for Tailwind v4 compatibility
+- Created postcss.config.js with Tailwind and autoprefixer plugins
+- Added tailwind.config.js with custom dark theme color palette
+- Created src/renderer/styles.css with:
+  - @theme block for Tailwind v4 theme configuration
+  - Custom colors: bg-deep, bg-primary, bg-elevated, bg-surface
+  - Text colors: text-muted, text-secondary, text-primary, text-bright
+  - Accent and semantic colors (success, warning, error)
+  - Typography scale and spacing system
+  - Textured background with SVG noise overlay effect
+  - Component classes (btn, input, card variants)
+- Build passes successfully
+- All unit tests pass (6 tests)
+- Commit: 55bfc7b
+
+[COMPLETED] Create React renderer entry point with basic shell UI
+- Installed React 18 and React DOM with type definitions
+- Updated src/renderer/index.tsx to use React with StrictMode and createRoot
+- Created shell UI in src/renderer/App.tsx with three-panel layout:
+  - Left panel: Files (220px width)
+  - Center panel: Editor (flexible width)
+  - Right panel: Agent chat (300px width)
+  - Bottom panel: Git + Output (140px height)
+- Uses existing Tailwind dark theme and textured background
+- Build passes successfully
+- All unit tests pass (6 tests)
+- Commit: b3b3e4d
+
+[COMPLETED] Write E2E test: app launches and shows window
+- Created tests/e2e/app-launch.spec.ts with Playwright Electron tests:
+  - Test 1: "app launches and shows window" - verifies window exists and is visible
+  - Test 2: "window displays GSD IDE heading" - verifies app content loads
+  - Test 3: "window shows three-panel layout" - verifies Files, Editor, Agent panels
+  - Test 4: "window shows bottom panels" - verifies Git and Output panels
+- Configured Electron launch with --no-sandbox for Linux compatibility
+- Added test:e2e:headless script to package.json for xvfb-run on headless servers
+- Reinstalled Electron (was corrupted in node_modules)
+- Build passes successfully
+- All unit tests pass (6 tests)
+- E2E tests require display environment (xvfb-run on headless Linux, or native display)
