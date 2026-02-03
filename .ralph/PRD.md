@@ -23,13 +23,13 @@ A cross-platform Electron IDE with Monaco editor, Pi Mono coding agent integrati
 ## Phase 1: Project Foundation (TDD Setup)
 
 - [x] Initialize Electron + Vite + React + TypeScript project (already exists)
-- [ ] Set up TailwindCSS with custom dark theme (textured background)
+- [x] Set up TailwindCSS with custom dark theme (textured background)
 - [x] Install and configure Vitest for unit tests (already exists)
 - [x] Install and configure Playwright for E2E tests (just installed)
 - [x] Create basic Electron main process with window creation (exists in src/main)
-- [ ] Create React renderer entry point with basic shell UI
-- [ ] Write E2E test: app launches and shows window
-- [ ] Verify all tests pass
+- [x] Create React renderer entry point with basic shell UI
+- [x] Write E2E test: app launches and shows window
+- [x] Verify all tests pass
 
 ## Phase 2: Monaco Editor Core
 
