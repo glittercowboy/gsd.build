@@ -1,9 +1,12 @@
+import EditorPanel from './components/EditorPanel'
+
 interface PanelProps {
   title: string
   children?: React.ReactNode
+  noPadding?: boolean
 }
 
-function Panel({ title, children }: PanelProps) {
+function Panel({ title, children, noPadding }: PanelProps) {
   return (
     <div className="flex flex-col h-full">
       <div className="px-md py-sm border-b border-border">
@@ -11,7 +14,7 @@ function Panel({ title, children }: PanelProps) {
           {title}
         </span>
       </div>
-      <div className="flex-1 overflow-auto p-sm">
+      <div className={`flex-1 overflow-auto ${noPadding ? '' : 'p-sm'}`}>
         {children}
       </div>
     </div>
@@ -36,15 +39,8 @@ export default function App() {
 
         {/* Editor Panel (Center) */}
         <main className="flex-1 flex flex-col min-w-0 bg-bg-primary">
-          <Panel title="Editor">
-            <div className="flex items-center justify-center h-full">
-              <div className="text-center">
-                <h2 className="text-h2 text-text-bright mb-lg">GSD IDE</h2>
-                <p className="text-text-secondary text-body-small">
-                  Open a folder or file to get started
-                </p>
-              </div>
-            </div>
+          <Panel title="Editor" noPadding>
+            <EditorPanel file={null} />
           </Panel>
         </main>
 
